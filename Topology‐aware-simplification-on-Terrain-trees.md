@@ -10,6 +10,10 @@ and the geometry of a terrain in a completely controlled way.
 A topology-aware mesh simplification can be done with the proposed gradient-aware edge contraction.
 This library includes the implementation of topology-aware mesh simplification on Terrain trees, and a parallel version of the implementation which utilizes OpenMP. 
 
+### Source code location ###
+Currently, this library is stored as the [features/mesh_simplification_parallel](https://github.com/UMDGeoVis/Terrain_Trees/tree/features/mesh_simplification_parallel) branch of the Terrain trees library GitHub repository.
+We are planning to merge it to the main library in the near future.
+
 ### Reference Paper ###
 
 Yunting Song, Riccardo Fellegara, Federico Iuricich, and Leila De Floriani. 
@@ -18,8 +22,8 @@ In Proceedings of SIGSPATIAL’21, Beijing, China, November 2–5, 2021, 12 page
 [doi](https://doi.org/10.1145/3474717.3484261)
 
 Riccardo Fellegara, Federico Iuricich, Yunting Song, and Leila De Floriani.
-*Terrain trees: a framework for representing, analyzing and visualizing triangulated terrains*.
-GeoInformatica (2022), 1–40.
+*Terrain trees: a framework for representing, analyzing and visualizing triangulated terrains*. GeoInformatica 27.3 (2023): 525-564. [doi](https://link.springer.com/article/10.1007/s10707-022-00472-3)
 
 Federico Iuricich and Leila De Floriani. 2017. *Hierarchical Forman Triangulation: A multiscale model for scalar field*
 *analysis.* Computers & Graphics 66 (2017), 113–123. https://doi.org/10.1016/j.cag.2017.05.015
+

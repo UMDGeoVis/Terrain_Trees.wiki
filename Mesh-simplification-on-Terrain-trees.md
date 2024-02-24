@@ -1,3 +1,4 @@
+# Topology-aware mesh simplification
 Spurious critical points, naturally occurring in data due to noisy acquisitions, can severely affect
 terrain analysis. For this reason, several simplification approaches capable of removing spurious
 features, while maintaining important critical points, have been defined in the literature.
